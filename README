@@ -1,0 +1,24 @@
+Alpha big dot display.
+simple working example of connection and messaging for the dispalys over serial interface.
+
+
+
+adb120.py is the basic command line interface.
+
+multiline is for signs with more than one display line. it updates time when writing a new message.
+
+weatherdisplay is an example of displaying local weather.
+
+commands just return hex or binary codes in a more readable format.
+
+imageEditor.xlsm is an excel example of how you can create binary image for display on the panel
+
+app.py is a webserver example that presents a website to write messages to the panel.
+
+processBMP will take a bmp image created in paint or other and convert it to prn for display.
+
+jokeGenerator.py will either pull a joke from the internet or from a text file in random or sequential order
+
+
+I did not include the pdf from the manufacturer but I can give it out per request.
+I run serveral of these signs in different locations with varying programs. This repository only serves as an example.
